@@ -1,7 +1,7 @@
 {
-  "best_model": "LinearRegression",
-  "test_MAE": 0.3913221241159588,
-  "test_RMSE": 0.7579526131593328,
-  "test_R2": 0.0615737655848394,
+  "best_model": "HistGB",
+  "test_MAE": 0.345070880175298,
+  "test_RMSE": 0.7009015070810363,
+  "test_R2": 0.19752775817760804,
   "selected_target": "target_4_1601"
 }
